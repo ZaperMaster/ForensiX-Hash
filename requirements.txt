@@ -1,11 +1,11 @@
 # Motor y versión web (python -m web). La app de escritorio añade desktop/requirements.txt.
-fastapi==0.161.1
-uvicorn==0.54.0
+fastapi==0.165.0
+uvicorn==0.55.0
 # Firma de las actualizaciones automáticas (Ed25519)
 cryptography==50.0.2
 # Informe PDF con el registro adjunto e imágenes E01
-pypdf==6.21.4
+pypdf==7.2.0
 libewf-python==20260924
 # Tests
-pytest==9.1.1
-httpx2==2.16.0
+pytest==9.2.0
+httpx2==2.16.2
