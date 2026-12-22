@@ -4,7 +4,7 @@ uvicorn==0.54.0
 # Firma de las actualizaciones automáticas (Ed25519)
 cryptography==50.0.2
 # Informe PDF con el registro adjunto e imágenes E01
-pypdf==6.21.4
+pypdf==7.2.0
 libewf-python==20260924
 # Tests
 pytest==9.1.1
